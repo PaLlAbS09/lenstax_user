@@ -1,6 +1,6 @@
 <?php  
     $dbhost = 'localhost';
-    $dbuser = '';  
+    $dbuser = 'root';  
     $dbpass = '';    
     $dbname = 'lenstaxuser_testcrm_db'; 
 
