@@ -1,0 +1,518 @@
+Response from Server B:   {"status":"Error"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B:   {"status":"insert into master_user_details set user_id ='EDU000003',lenstaxuser_id ='1000033',name ='BARNALI  MAL',dob='1997-02-10',address='LOCO AMBAGAN, BURDWAN',pin_code='713101',password='',designation_id ='39',branch_id='1',short_description='N\/A',email='lenstax009@gmail.com',contact='8609112718',status='1',salary_status='1',basic_amount='18000.00',total_salary ='18000.00',pf_amount='0.00',esi_amount='0.00',salary_mode='0',created_by='TIP0001',created_on='2025-12-28 13:43:32'"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"insert into master_user_details set user_id ='EDU000011',lenstaxuser_id ='1000091',name ='Dibyojyoti  Sardar',dob='1994-10-19',address='Vill Sahapur Po-barala Ps-sagardhigi District -murshidabad State-west Bengal',pin_code='731224',user_name='UkdsaWVXOXFlVzkwYVZOaGNtUmhjZyUzRCUzRA==',password='TVRJelFFUnBZbmx2YW5sdmRHbFRZWEprWVhJJTNE',designation_id ='3',branch_id='8',short_description='N\/A',email='lenstax136@gmail.com',contact='6295875159',status='1',salary_status='1',basic_amount='6000.00',total_salary ='6000.00',pf_amount='0.00',esi_amount='0.00',salary_mode='0',created_by='EDU000001',created_on='2025-12-29 18:13:40'"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   {"status":"Success","query":"insert into master_user_details set user_id ='LNSU000035',lenstaxuser_id ='1000089',name ='Soumava  Sarkar',dob='2003-08-15',address='Shankari Pukur Housing, Parihata, Bardhaman',pin_code='713103',password='TVRJelFGTnZkVzFoZG1FJTNE',designation_id ='39',branch_id='1',short_description='N\/A',email='lenstax061@gmail.com',contact='9474170575',status='1',salary_status='1',basic_amount='14000.00',total_salary ='14000.00',pf_amount='0.00',esi_amount='0.00',salary_mode='0',created_by='LNSU000001',created_on='2026-01-13 12:14:14'"}
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   {"status":"Error","message":"Invalid User ID"}
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B:   
+Response from Server B:   
+Response from Server B:   
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+Response from Server B: {"status":"Success","message":"Database Updated"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B: 
+Response from Server B:   {"status":"Success"}
+Response from Server B: 
+Response from Server B: 
+Response from Server B: 
+Response from Server B:   {"status":"Success"}
+Response from Server B: 
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+cURL Error connecting to Bengal Venture: 
+cURL Error connecting to Bengal Venture: 
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000005","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000006","lenstaxuser_id":"1000033","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000007","lenstaxuser_id":"1000033","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000008","lenstaxuser_id":"1000034","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000009","lenstaxuser_id":"1000184","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000010","lenstaxuser_id":"1000184","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000002","lenstaxuser_id":"1000076","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000003","lenstaxuser_id":"1000029","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000003","lenstaxuser_id":"1000245","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000004","lenstaxuser_id":"1000261","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000005","lenstaxuser_id":"1000302","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000006","lenstaxuser_id":"1000303","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000007","lenstaxuser_id":"1000306","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000008","lenstaxuser_id":"1000310","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000009","lenstaxuser_id":"1000313","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000010","lenstaxuser_id":"1000314","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+cURL Error connecting to Bengal Venture: 
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000011","lenstaxuser_id":"1000315","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000012","lenstaxuser_id":"1000316","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000013","lenstaxuser_id":"1000317","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000014","lenstaxuser_id":"1000318","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000015","lenstaxuser_id":"1000319","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000016","lenstaxuser_id":"1000320","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000017","lenstaxuser_id":"1000123","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000019","lenstaxuser_id":"1000321","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000020","lenstaxuser_id":"1000322","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000021","lenstaxuser_id":"1000323","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000022","lenstaxuser_id":"1000324","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000023","lenstaxuser_id":"1000325","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000024","lenstaxuser_id":"1000326","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000025","lenstaxuser_id":"1000327","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000026","lenstaxuser_id":"1000328","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000027","lenstaxuser_id":"1000329","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000028","lenstaxuser_id":"1000330","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000029","lenstaxuser_id":"1000331","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+cURL Error connecting to Bengal Venture: 
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000030","lenstaxuser_id":"1000332","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000031","lenstaxuser_id":"1000333","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000032","lenstaxuser_id":"1000334","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+cURL Error connecting to Bengal Venture: 
+cURL Error connecting to Bengal Venture: 
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000035","lenstaxuser_id":"1000033","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000036","lenstaxuser_id":"1000034","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000037","lenstaxuser_id":"1000335","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+cURL Error connecting to Bengal Venture: 
+cURL Error connecting to Bengal Venture: 
+cURL Error connecting to Bengal Venture: 
+cURL Error connecting to Bengal Venture: 
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000038","lenstaxuser_id":"1000089","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000037","lenstaxuser_id":"1000336","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000037","lenstaxuser_id":"1000337","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000038","lenstaxuser_id":"1000338","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000039","lenstaxuser_id":"1000339","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000041","lenstaxuser_id":"1000340","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000042","lenstaxuser_id":"1000341","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000043","lenstaxuser_id":"1000342","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000044","lenstaxuser_id":"1000343","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000045","lenstaxuser_id":"1000344","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000046","lenstaxuser_id":"1000345","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000047","lenstaxuser_id":"1000346","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000048","lenstaxuser_id":"1000347","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Bengal Venture: {"status":"Success","message":"Employee added successfully across Bengal Venture domains with designation ID 3.","userId":"BV0000049","lenstaxuser_id":"1000348","designation_id":3,"syncedDomains":["ticto","floorsathi","chakraplus","revobin","solardharti"],"errors":null}
+Response from Server B:   {"status":"Success"}
+Response from Server B:   {"status":"Success"}

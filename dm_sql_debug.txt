@@ -1,0 +1,12 @@
+18:39:49
+SELECT o.organization_id, o.organization_name,
+            o.organization_pan, o.organization_gst,
+            o.opening_balance, o.dedicated_manager AS dm_raw,
+            TRIM(CONCAT(COALESCE(dm.first_name,''), ' ', COALESCE(dm.last_name,''))) AS dm_name
+     FROM organization_master o
+     LEFT JOIN user_table dm ON dm.user_id = o.dedicated_manager
+     WHERE o.status = '1'   
+     ORDER BY o.organization_id ASC
+     LIMIT 0, 10
+
+Error: 

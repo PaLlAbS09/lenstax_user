@@ -1,0 +1,24 @@
+[12-Jul-2020 07:29:43 America/Chicago] My access token: 
+[12-Jul-2020 07:29:45 America/Chicago] PHP Fatal error:  Uncaught Facebook\Exceptions\FacebookAuthenticationException: (#803) Some of the aliases you requested do not exist: v7 in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php:131
+Stack trace:
+#0 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(210): Facebook\Exceptions\FacebookResponseException::create(Object(Facebook\FacebookResponse))
+#1 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(255): Facebook\FacebookResponse->makeException()
+#2 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(82): Facebook\FacebookResponse->decodeBody()
+#3 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookClient.php(224): Facebook\FacebookResponse->__construct(Object(Facebook\FacebookRequest), '{"error":{"mess...', 0, Array)
+#4 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/web/leads.php(31): Facebook\FacebookClient->sendReq in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php on line 131
+[12-Jul-2020 07:31:43 America/Chicago] My access token: 
+[12-Jul-2020 07:31:44 America/Chicago] PHP Fatal error:  Uncaught Facebook\Exceptions\FacebookAuthenticationException: (#803) Some of the aliases you requested do not exist: v7 in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php:131
+Stack trace:
+#0 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(210): Facebook\Exceptions\FacebookResponseException::create(Object(Facebook\FacebookResponse))
+#1 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(255): Facebook\FacebookResponse->makeException()
+#2 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(82): Facebook\FacebookResponse->decodeBody()
+#3 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookClient.php(224): Facebook\FacebookResponse->__construct(Object(Facebook\FacebookRequest), '{"error":{"mess...', 0, Array)
+#4 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/web/leads.php(31): Facebook\FacebookClient->sendReq in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php on line 131
+[12-Jul-2020 07:37:57 America/Chicago] My access token: 
+[12-Jul-2020 07:37:58 America/Chicago] PHP Fatal error:  Uncaught Facebook\Exceptions\FacebookAuthenticationException: Unknown path components: /6198460355438/leads in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php:131
+Stack trace:
+#0 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(210): Facebook\Exceptions\FacebookResponseException::create(Object(Facebook\FacebookResponse))
+#1 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(255): Facebook\FacebookResponse->makeException()
+#2 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookResponse.php(82): Facebook\FacebookResponse->decodeBody()
+#3 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/FacebookClient.php(224): Facebook\FacebookResponse->__construct(Object(Facebook\FacebookRequest), '{"error":{"mess...', 0, Array)
+#4 /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/web/leads.php(31): Facebook\FacebookClient->sendRequest(Object( in /home2/bengaad3/lenstax.com/auth/core/irj/app/facebook/src/Facebook/Exceptions/FacebookResponseException.php on line 131

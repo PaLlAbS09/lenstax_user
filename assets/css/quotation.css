@@ -1,0 +1,247 @@
+    /* .full-width-image {
+        width: 100%;
+        height: auto;
+    } */
+    .header-image{
+        width: 300px;
+        height: 300px;
+    }
+    body {
+        display: flex;
+        flex-direction: column;
+        /* min-height: 90vh; */
+        /* height: 300px; */
+        overflow-x: hidden;
+    }
+    html, body {
+        height: 100%;
+    }
+    .logo{
+        width: 300px;
+        height: 150px;
+        float: right;
+    }
+    .Sincerely{
+        color: #ffff;
+        width: 120px;
+        font-size: 20px;
+        text-transform: uppercase;
+        font-weight: 400;
+        margin-left: -10px;
+        margin-top: 40px;
+    }
+    .footer .col {
+        padding: 10px;
+    }
+    .footer {
+        margin-top: auto;
+    }
+    .footer-text{
+        text-transform: uppercase;
+        font-weight: 700;
+        color: #08163d;
+        font-size: 16px;
+        padding-left: 15px;
+    }
+    .contact-details{
+        padding-left: 18px;
+        color: #ffffff;
+        font-size: 22px;
+        margin-top: -6px;
+    }
+    .back-color .col-1{
+        width: 12%;
+        margin-left: -13px;
+    }
+    .back-color .col-2,
+    .back-color .col-3{
+        margin-top: 15px;
+    }
+    .back-color{
+        display: flex;
+        height: 136px;
+        width: 100%;
+    }
+    .designation{
+        text-transform: uppercase;
+        padding-left: 20px;
+        margin-top: 10px;
+    }
+    .designation strong{
+        font-size: 16px;
+        font-weight: 800;
+        color: #000;
+    }
+    .desg{
+        font-size: 18px;
+        color: #000;
+    }
+    .contact-details,
+    .address {
+        z-index: 1;
+        position: relative;
+    }
+    .contact-details{
+        font-size: 18px;
+        color: #ffff;
+    }
+    .address{
+        font-size: 22px;
+        color: #ffff;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-top: 10px;
+        margin-left: 60px;
+    }
+
+    .footer-image img{
+        position: absolute;
+        margin-top: -5%;
+        left: -.5%;
+        height: 41%;
+        width: 100%;
+        z-index: -1;
+    }
+    .content .heading{
+        font-weight: 700;
+    }
+    .container{
+        font-family: system-ui;
+        margin-top: -110px;
+        margin-left: 150px;
+    }
+    .text{
+        font-weight: 500;
+        font-size: 22px;
+    }
+    ol .heading{
+        font-size: 20px;
+    }
+    ol ul li{
+        font-size: 18px;
+    }
+    table, table tr, td, table thead th{
+        border: 1px solid #ccc !important;
+    }
+    .main-content p{
+        font-size: 22px;
+    }
+    .main-content ol li{
+        font-size: 16px;
+    }
+    table th{
+        font-size: 18px;
+    }
+/* .watermark{
+    background-image: url(https://system.lenstax.com/quotationImage/lenstax-icon.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    opacity: 0.05;
+    filter: grayscale(100%) contrast(400%);
+    z-index: 9999999;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    background-color: transparent !important;
+} */
+/* Print Styles */
+@media print 
+{   
+    /* .watermark{
+    background-image: url(https://system.lenstax.com/quotationImage/lenstax-icon.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    opacity: 0.05;
+    filter: grayscale(100%) contrast(400%);
+    z-index: 9999999;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: transparent !important;
+}              */
+    body {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    .container {
+        position: absolute;
+        max-width: 100%;
+        padding: 0;
+        margin-top: 80px;
+        margin-bottom: 150px;
+        margin-left: 80px !important;
+        padding-right: 150px;
+    }
+    .header-image, .logo {
+        width: 150px;
+        height: auto;
+    }
+    .print-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        z-index: 1000;
+    }
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        z-index: 1000;
+    }
+    .footer-image img {
+        width: 100%;
+        height: 210px;
+        margin-top: -65px !important;
+        bottom: 0;
+    }
+    h3, h4, h5, ol {
+        page-break-inside: avoid;
+    }
+    .Sincerely{
+        font-size: 20px;
+        margin-left: -22px;
+        margin-top: 32px;
+    }
+    .designation{
+        font-size: 10px;
+        margin-top: 0px;
+    }
+    .desg{
+        font-size: 12px;
+    }
+    .name{
+        font-size: 10px !important;
+        margin-top: -50px !important;
+    }
+    .contact-details{
+        font-size: 12px;
+        color: #ffff;
+        margin-top: -15px;
+    }
+    .address{
+        position: absolute;
+        font-size: 12px;
+        color: #ffff;
+        margin-top: -12px;
+    }
+    .main-content{
+        height: 65%;
+    }
+    .footer-text{
+        margin-top: 60px;
+        font-size: 12px;
+        padding-left: 15px;
+        /* padding-bottom: -30px !important; */
+        margin-bottom: -10px !important;
+    }
+}

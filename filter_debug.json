@@ -1,0 +1,12 @@
+{
+    "time": "2026-08-11 11:02:15",
+    "postService": "gst",
+    "postStatus": "",
+    "postClassif": 0,
+    "gstGroupId": 1,
+    "serviceWhere": " AND EXISTS (\n        SELECT 1 FROM service_subscribe ss\n        JOIN service_master sm ON ss.service_id = sm.id\n        WHERE ss.organization_id = o.organization_id AND sm.service_group = '1'\n    )",
+    "statusWhere": "",
+    "filteredSql": "SELECT COUNT(*) AS c FROM organization_master o WHERE o.status = '1' AND o.dedicated_manager = '1000144'   AND EXISTS (\n        SELECT 1 FROM service_subscribe ss\n        JOIN service_master sm ON ss.service_id = sm.id\n        WHERE ss.organization_id = o.organization_id AND sm.service_group = '1'\n    ) ",
+    "sqlError": "",
+    "filteredRecords": 11
+}

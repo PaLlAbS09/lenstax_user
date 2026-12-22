@@ -1,0 +1,42 @@
+{
+    "sql": "SELECT o.organization_id, o.organization_name,\n            o.organization_pan, o.organization_gst,\n            o.opening_balance, o.dedicated_manager AS dm_raw,\n            TRIM(CONCAT(COALESCE(dm.first_name,''), ' ', COALESCE(dm.last_name,''))) AS dm_name\n     FROM organization_master o\n     LEFT JOIN user_table dm ON dm.user_id = o.dedicated_manager\n     WHERE o.status = '1'   \n     ORDER BY o.organization_id ASC\n     LIMIT 0, 10",
+    "sql_error": "",
+    "rows_sample": [
+        {
+            "org_id": "4",
+            "org_name": "DAS ENTERPRISE(ARUP DAS)",
+            "dm_raw": "1000059",
+            "dm_name": "Sk Badsha"
+        },
+        {
+            "org_id": "8",
+            "org_name": "CHOWDHURY PHARMATICALS",
+            "dm_raw": "1000034",
+            "dm_name": "BISWAJIT MAL"
+        },
+        {
+            "org_id": "9",
+            "org_name": "JASODA DISTRIBUTORS",
+            "dm_raw": "1000065",
+            "dm_name": "SAYANTA CHAKRABORTY"
+        },
+        {
+            "org_id": "10",
+            "org_name": "JASODA PHARMACY",
+            "dm_raw": "1000065",
+            "dm_name": "SAYANTA CHAKRABORTY"
+        },
+        {
+            "org_id": "11",
+            "org_name": "UMA MEDICAL ",
+            "dm_raw": "1000065",
+            "dm_name": "SAYANTA CHAKRABORTY"
+        }
+    ],
+    "user_check": {
+        "user_id": "1000059",
+        "first_name": "Sk",
+        "last_name": "Badsha",
+        "status": "ACTIVE"
+    }
+}

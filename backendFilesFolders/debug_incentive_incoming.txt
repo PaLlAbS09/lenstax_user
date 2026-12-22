@@ -1,0 +1,4 @@
+{"lead_id":"2025121317110400031500","user_id":"TIP000114","lenstaxuser_id":"TVRBd01ESXlOZyUzRCUzRA==","incentive_amount":"100","incentive_taken":"0","incentive_generated_date_time":"2025-12-24 13:13:12","expertUserId":"TIP0001","status":"0"}
+{"lead_id":"2025121317110400031500","user_id":"TIP000114","lenstaxuser_id":"TVRBd01ESXlOZyUzRCUzRA==","incentive_amount":"100","incentive_taken":"0","incentive_generated_date_time":"2025-12-24 14:18:56","expertUserId":"TIP0001","status":"0"}
+{"lead_id":"2025121317110400031500","user_id":"TIP000114","lenstaxuser_id":"TVRBd01ESXlOZyUzRCUzRA==","incentive_amount":"100","incentive_taken":"0","incentive_generated_date_time":"2025-12-24 14:21:30","expertUserId":"TIP0001","status":"0"}
+{"lead_id":"2025121317112500033667","user_id":"TIP000114","lenstaxuser_id":"TVRBd01ESXlOZyUzRCUzRA==","incentive_amount":"100","incentive_taken":"0","incentive_generated_date_time":"2025-12-26 13:38:48","expertUserId":"TIP0001","status":"0"}
