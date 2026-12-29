@@ -1,6 +1,10 @@
 <?php
-$selectUserProfilePic = mysqli_query($conn, "SELECT * FROM user_table WHERE user_id='" . $_SESSION['userDataLenstaxCrm']['user_id'] . "'");
-$rowUserProfilePic = mysqli_fetch_array($selectUserProfilePic);
+$conn = $GLOBALS['conn'] ?? ($conn ?? null);
+$rowUserProfilePic = [];
+if ($conn instanceof mysqli) {
+	$selectUserProfilePic = mysqli_query($conn, "SELECT * FROM user_table WHERE user_id='" . $_SESSION['userDataLenstaxCrm']['user_id'] . "'");
+	$rowUserProfilePic = $selectUserProfilePic ? (mysqli_fetch_array($selectUserProfilePic) ?: []) : [];
+}
 
 $imageSrc = "app-assets/images/portrait/small/avatar-s-11.jpg"; // Default image
 if (!empty($rowUserProfilePic['image_file'])) {

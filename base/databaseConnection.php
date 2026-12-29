@@ -2,12 +2,24 @@
     $dbhost = 'localhost';
     $dbuser = 'root';  
     $dbpass = '';    
-    $dbname = 'lenstaxuser_testcrm_db'; 
+    $dbname = 'lenstaxuser_testcrm'; 
 
     // make a connection to mysql here
-    $conn = mysqli_connect($dbhost, $dbuser, $dbpass, $dbname);   
-    mysqli_set_charset($conn,"utf8");
+   try {
+    $conn = mysqli_connect($dbhost, $dbuser, $dbpass, $dbname);
 
+    if (!$conn) {
+        error_log('Database Connection Error: ' . mysqli_connect_error());
+        return;
+    }
+
+    mysqli_set_charset($conn, "utf8");
+
+} catch (Throwable $e) {
+    error_log('Database Connection Exception: ' . $e->getMessage());
+    $conn = null;
+    return;
+}
     //Some Default Values For Project
     date_default_timezone_set('Asia/Kolkata');
     $whenadded=$datetime=date('Y-m-d H:i:s');

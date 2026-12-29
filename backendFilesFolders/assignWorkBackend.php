@@ -1,4 +1,8 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', '0');
+ini_set('log_errors', '1');
+ini_set('error_log', __DIR__ . '/assignWorkBackend_errors.log');
 ob_start();
 session_start();
 // Normalize only known platform identifiers; never use raw input as a table name.
@@ -37,6 +41,7 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
 } else {
     /* CRM DATABASE CONNECTION STARTS */
     include 'databaseConnection.php';
+    $conn = $GLOBALS['conn'] ?? null;
     /**
      * Legacy dashboard sends the five slot inputs as one formatted
      * workDetails string. Recover per-slot text for the new domains
@@ -69,6 +74,120 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                 $slots[$labelToSlot[$label]] = trim(substr($details, $start, $end - $start));
             }
             return $slots;
+        }
+    }
+
+    /**
+     * Validate submitted organizations against organization_master.dedicated_manager.
+     * Returns validated organization IDs, or false when any submitted ID is invalid.
+     */
+    if (!function_exists('validateAssignedOrganizations')) {
+        function validateAssignedOrganizations($conn, $employeeId, $organizationIds, &$errorMessage = '')
+        {
+            $errorMessage = '';
+            if (!is_array($organizationIds)) {
+                $errorMessage = 'Invalid organization selection.';
+                return false;
+            }
+
+            $cleanIds = [];
+            foreach ($organizationIds as $organizationId) {
+                if (!is_scalar($organizationId) || !ctype_digit((string)$organizationId) || (int)$organizationId <= 0) {
+                    $errorMessage = 'Invalid organization ID submitted.';
+                    return false;
+                }
+                $cleanIds[] = (int)$organizationId;
+            }
+            $cleanIds = array_values(array_unique($cleanIds));
+
+            if (empty($cleanIds)) {
+                return [];
+            }
+
+            $stmt = mysqli_prepare(
+                $conn,
+                "SELECT organization_id FROM organization_master
+                 WHERE organization_id = ? AND TRIM(dedicated_manager) = ? LIMIT 1"
+            );
+
+            if (!$stmt) {
+                $errorMessage = 'Could not validate organization selection.';
+                return false;
+            }
+
+            $employeeIdString = (string)$employeeId;
+            $validatedIds = [];
+
+            foreach ($cleanIds as $organizationId) {
+                mysqli_stmt_bind_param($stmt, "is", $organizationId, $employeeIdString);
+                if (!mysqli_stmt_execute($stmt)) {
+                    mysqli_stmt_close($stmt);
+                    $errorMessage = 'Organization validation query failed.';
+                    return false;
+                }
+
+                $result = mysqli_stmt_get_result($stmt);
+                if (!$result || mysqli_num_rows($result) !== 1) {
+                    mysqli_stmt_close($stmt);
+                    $errorMessage = 'One or more selected organizations do not belong to employee ID ' . $employeeId . '.';
+                    return false;
+                }
+                $validatedIds[] = $organizationId;
+            }
+
+            mysqli_stmt_close($stmt);
+            return $validatedIds;
+        }
+    }
+
+    /**
+     * Save employee/work/organization links.
+     * The unique key on the mapping table prevents duplicate mappings.
+     */
+    if (!function_exists('saveWorkOrganizationMappings')) {
+        function saveWorkOrganizationMappings($conn, $workId, $employeeId, $organizationIds, $assignedBy, &$errorMessage = '')
+        {
+            $errorMessage = '';
+            if (empty($organizationIds)) {
+                return true;
+            }
+
+            $stmt = mysqli_prepare(
+                $conn,
+                "INSERT IGNORE INTO lenstax_work_organization_map
+                 (work_id, employee_id, organization_id, assigned_by)
+                 VALUES (?, ?, ?, ?)"
+            );
+
+            if (!$stmt) {
+                $errorMessage = 'Could not prepare organization mapping save query. Please confirm the mapping table exists.';
+                return false;
+            }
+
+            $workIdInt = (int)$workId;
+            $employeeIdInt = (int)$employeeId;
+            $assignedByInt = (int)$assignedBy;
+
+            foreach ($organizationIds as $organizationId) {
+                $organizationIdInt = (int)$organizationId;
+                mysqli_stmt_bind_param(
+                    $stmt,
+                    "iiii",
+                    $workIdInt,
+                    $employeeIdInt,
+                    $organizationIdInt,
+                    $assignedByInt
+                );
+
+                if (!mysqli_stmt_execute($stmt)) {
+                    $errorMessage = 'Failed to save organization mapping: ' . mysqli_stmt_error($stmt);
+                    mysqli_stmt_close($stmt);
+                    return false;
+                }
+            }
+
+            mysqli_stmt_close($stmt);
+            return true;
         }
     }
 
@@ -407,6 +526,41 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
             $worksByPlatform[$assignFor][] = $finalDescription;
         }
 
+        // Organization selection is mandatory only when this assignment contains Lenstax work.
+        $hasLenstaxWork = isset($worksByPlatform['Lenstax']);
+        $validatedOrganizationsByUser = [];
+        $invalidOrganizationUsers = [];
+
+        foreach ($targetUsersForCard as $userId) {
+            $submittedOrganizations = [];
+            if (isset($assignment['organizations']) && is_array($assignment['organizations'])) {
+                $submittedOrganizations = $assignment['organizations'][(string)$userId] ?? [];
+            }
+
+            if (!$hasLenstaxWork && empty($submittedOrganizations)) {
+                $validatedOrganizationsByUser[(string)$userId] = [];
+                continue;
+            }
+
+            $organizationError = '';
+            $validatedIds = validateAssignedOrganizations(
+                $conn,
+                $userId,
+                is_array($submittedOrganizations) ? $submittedOrganizations : [],
+                $organizationError
+            );
+
+            if ($validatedIds === false || ($hasLenstaxWork && empty($validatedIds))) {
+                $invalidOrganizationUsers[(string)$userId] = true;
+                $customErrorMsg[] = $organizationError !== ''
+                    ? $organizationError
+                    : "Select at least one organization for employee ID " . $userId . " before assigning Lenstax work.";
+                continue;
+            }
+
+            $validatedOrganizationsByUser[(string)$userId] = $validatedIds;
+        }
+
         foreach ($dates as $date) {
             if (empty($date))
                 continue;
@@ -421,6 +575,10 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                 }
 
                 foreach ($targetUsersForCard as $userId) {
+                    if ($assignFor === 'Lenstax' && isset($invalidOrganizationUsers[(string)$userId])) {
+                        continue;
+                    }
+
                     // If an employee's out-time has been recorded in the system, no new tasks can be assigned for that day
                     if (isEmployeeOutTimeRecorded($conn, $userId, $date)) {
                         $nameQ = mysqli_query($conn, "SELECT first_name, middle_name, last_name FROM user_table WHERE user_id='$userId'");
@@ -454,6 +612,8 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                             }
                         }
 
+                        $currentWorkId = (int)$row['id'];
+
                         if (!empty($newDetails)) {
                             $appendDescription = mysqli_real_escape_string($conn, implode(',<br> ', $newDetails));
                             $pdfUpdateSql = '';
@@ -461,13 +621,31 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                             if (!empty($pdfFile)) {
                                 $pdfUpdateSql = ", work_pdf='" . $pdfFile . "'";
                             }
-                            $updateQuery = mysqli_query($conn, "UPDATE " . $tableName . " SET work_details_by_admin=CONCAT(work_details_by_admin, ',<br> ', '" . $appendDescription . "')" . $pdfUpdateSql . " WHERE id='" . $row['id'] . "'");
+                            $updateQuery = mysqli_query($conn, "UPDATE " . $tableName . " SET work_details_by_admin=CONCAT(work_details_by_admin, ',<br> ', '" . $appendDescription . "')" . $pdfUpdateSql . " WHERE id='" . $currentWorkId . "'");
                             if ($updateQuery) {
                                 $insertStatus = true;
                                 $globalInsertStatus = true;
                             }
                         } else {
                             $customErrorMsg[] = "Already work assigned for " . $assignFor . " in " . $date;
+                        }
+
+                        // Even if the work description already existed, link any newly selected
+                        // organizations to this existing Lenstax work record.
+                        if ($assignFor === 'Lenstax' && !empty($validatedOrganizationsByUser[(string)$userId])) {
+                            $mappingError = '';
+                            if (saveWorkOrganizationMappings(
+                                $conn,
+                                $currentWorkId,
+                                $userId,
+                                $validatedOrganizationsByUser[(string)$userId],
+                                $_SESSION['userDataLenstaxCrm']['user_id'],
+                                $mappingError
+                            )) {
+                                $globalInsertStatus = true;
+                            } else {
+                                $customErrorMsg[] = $mappingError;
+                            }
                         }
                     } else {
                         $workDescription = mysqli_real_escape_string($conn, implode(',<br> ', $descriptions));
@@ -486,6 +664,21 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                         if ($workDetails) {
                             $insertStatus = true;
                             $globalInsertStatus = true;
+
+                            if ($assignFor === 'Lenstax' && !empty($validatedOrganizationsByUser[(string)$userId])) {
+                                $newWorkId = (int)mysqli_insert_id($conn);
+                                $mappingError = '';
+                                if (!saveWorkOrganizationMappings(
+                                    $conn,
+                                    $newWorkId,
+                                    $userId,
+                                    $validatedOrganizationsByUser[(string)$userId],
+                                    $_SESSION['userDataLenstaxCrm']['user_id'],
+                                    $mappingError
+                                )) {
+                                    $customErrorMsg[] = $mappingError;
+                                }
+                            }
                         }
                     }
                 }

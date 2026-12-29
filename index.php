@@ -25,7 +25,7 @@
 		}
 		if($_SESSION['userDataLenstaxCrm']['user_role']=="1")
 		{
-			$q = mysqli_query($conn, "SELECT sm.service_group, COUNT(ssl.id) as cnt FROM service_subscribe_log ssl JOIN service_master sm ON ssl.service_id = sm.id WHERE ssl.status='6' AND ssl.financial_year='$financial_year' GROUP BY sm.service_group");
+			$q = mysqli_query($conn, "SELECT sm.service_group, COUNT(subscription_log.log_id) as cnt FROM service_subscribe_log subscription_log JOIN service_master sm ON subscription_log.service_id = sm.id WHERE subscription_log.status='6' AND subscription_log.financial_year='$financial_year' GROUP BY sm.service_group");
 			$groupCounts = [];
 			while($r = mysqli_fetch_assoc($q)) $groupCounts[$r['service_group']] = $r['cnt'];
 			$selectQueryIndexGSTReguler = $groupCounts['1'] ?? 0;
@@ -41,7 +41,7 @@
 		}
 		else
 		{
-			$q = mysqli_query($conn, "SELECT sm.service_group, COUNT(ssl.id) as cnt FROM service_subscribe_log ssl JOIN service_master sm ON ssl.service_id = sm.id WHERE ssl.status='6' AND ssl.assign_to='".$_SESSION['userDataLenstaxCrm']['user_id']."' AND ssl.financial_year='$financial_year' GROUP BY sm.service_group");
+			$q = mysqli_query($conn, "SELECT sm.service_group, COUNT(subscription_log.log_id) as cnt FROM service_subscribe_log subscription_log JOIN service_master sm ON subscription_log.service_id = sm.id WHERE subscription_log.status='6' AND subscription_log.assign_to='".$_SESSION['userDataLenstaxCrm']['user_id']."' AND subscription_log.financial_year='$financial_year' GROUP BY sm.service_group");
 			$groupCounts = [];
 			while($r = mysqli_fetch_assoc($q)) $groupCounts[$r['service_group']] = $r['cnt'];
 			$selectQueryIndexGSTReguler = $groupCounts['1'] ?? 0;

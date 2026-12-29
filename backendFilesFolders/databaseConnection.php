@@ -1,8 +1,8 @@
 <?php  
     $dbhost = 'localhost';
-    $dbuser = 'lenstaxuser_testcrm_user'; 
-    $dbpass = 'DF%^&*&^%$dfg75QWE';    
-    $dbname = 'lenstaxuser_testcrm_db';
+    $dbuser = 'root'; 
+    $dbpass = '';    
+    $dbname = 'lenstaxuser_testcrm';
 
     // make a connection to mysql here
     $conn = mysqli_connect($dbhost, $dbuser, $dbpass, $dbname);   

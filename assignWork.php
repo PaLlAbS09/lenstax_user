@@ -267,10 +267,21 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                                         templateResult: formatUser,
                                         templateSelection: formatUser
                                     });
-                                    // Trigger out-time check on user selection change
-                                    $(`#card_${cIndex} .user-select-dropdown`).off('change.outtime').on('change.outtime', function () {
-                                        checkCardOutTime(cIndex);
-                                    });
+                                    // Refresh organization selectors whenever selected employees change.
+                                    $(`#card_${cIndex} .user-select-dropdown`)
+                                        .off('change.organizations')
+                                        .on('change.organizations', function () {
+                                            renderEmployeeOrganizations(cIndex);
+                                        });
+
+                                    // Keep the existing out-time validation unchanged.
+                                    $(`#card_${cIndex} .user-select-dropdown`)
+                                        .off('change.outtime')
+                                        .on('change.outtime', function () {
+                                            checkCardOutTime(cIndex);
+                                        });
+
+                                    renderEmployeeOrganizations(cIndex);
                                     checkCardOutTime(cIndex);
                                 }
                             });
@@ -279,6 +290,134 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                             $(`#card_${cIndex} .user-select-container`).hide();
                         }
                     }
+
+                    /**
+                     * Build one independent organization multi-select for each selected employee.
+                     * Organizations are loaded from organization_master using dedicated_manager.
+                     */
+                    function renderEmployeeOrganizations(cIndex) {
+                        const card = $(`#card_${cIndex}`);
+                        const selectedUsers = card.find('.user-select-dropdown').val() || [];
+                        const container = $(`#organizationContainer_${cIndex}`);
+
+                        container.empty();
+
+                        if (!selectedUsers.length) {
+                            updateOrganizationRequirement(cIndex);
+                            return;
+                        }
+
+                        selectedUsers.forEach(function (employeeId) {
+                            const selectedOption = card.find(
+                                `.user-select-dropdown option[value="${employeeId}"]`
+                            );
+                            const employeeLabel = selectedOption.text() || ('Employee ' + employeeId);
+                            const safeEmployeeId = String(employeeId).replace(/[^0-9]/g, '');
+
+                            const block = $(`
+                                <div class="col-12 mb-1 organization-employee-block"
+                                     data-employee-id="${safeEmployeeId}">
+                                    <div class="form-group row mb-1">
+                                        <div class="col-md-2">
+                                            <span class="font-weight-bold">Organization</span>
+                                            <small class="d-block text-muted">${$('<div>').text(employeeLabel).html()}</small>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <select
+                                                class="select2 form-control organization-select"
+                                                name="assignments[${cIndex}][organizations][${safeEmployeeId}][]"
+                                                multiple="multiple"
+                                                data-employee-id="${safeEmployeeId}"
+                                                data-loaded="0"
+                                                style="width:100%;">
+                                            </select>
+                                            <small class="text-muted">
+                                                Select the organization(s) allocated to this employee. Required only for Lenstax work.
+                                            </small>
+                                        </div>
+                                    </div>
+                                </div>
+                            `);
+
+                            container.append(block);
+
+                            const organizationSelect = block.find('.organization-select');
+                            organizationSelect.select2({
+                                placeholder: 'Loading organizations...',
+                                width: '100%'
+                            });
+
+                            $.ajax({
+                                type: 'POST',
+                                url: 'backendFilesFolders/getOrganizationsByEmployee',
+                                data: { employee_id: safeEmployeeId },
+                                dataType: 'json',
+                                success: function (response) {
+                                    organizationSelect.empty();
+
+                                    if (response && response.status === 'success' &&
+                                        Array.isArray(response.organizations)) {
+                                        response.organizations.forEach(function (organization) {
+                                            organizationSelect.append(
+                                                new Option(organization.name, organization.id, false, false)
+                                            );
+                                        });
+                                        organizationSelect.attr('data-loaded', '1');
+                                        organizationSelect.select2({
+                                            placeholder: response.organizations.length
+                                                ? 'Select Organization(s)'
+                                                : 'No organizations allocated to this employee',
+                                            width: '100%'
+                                        });
+                                    } else {
+                                        organizationSelect.attr('data-loaded', '1');
+                                        organizationSelect.select2({
+                                            placeholder: 'No organizations found',
+                                            width: '100%'
+                                        });
+                                    }
+
+                                    updateOrganizationRequirement(cIndex);
+                                },
+                                error: function () {
+                                    organizationSelect.empty();
+                                    organizationSelect.attr('data-loaded', '0');
+                                    organizationSelect.select2({
+                                        placeholder: 'Could not load organizations. Please refresh and try again.',
+                                        width: '100%'
+                                    });
+                                    updateOrganizationRequirement(cIndex);
+                                }
+                            });
+                        });
+
+                        updateOrganizationRequirement(cIndex);
+                    }
+
+                    /**
+                     * Organization selection is mandatory for every selected employee
+                     * only when at least one work item in this card uses Lenstax.
+                     */
+                    function updateOrganizationRequirement(cIndex) {
+                        const card = $(`#card_${cIndex}`);
+                        const hasLenstax = card.find('.platform-select').toArray().some(function (element) {
+                            return String($(element).val() || '').toLowerCase() === 'lenstax';
+                        });
+
+                        card.find('.organization-select').each(function () {
+                            $(this).prop('required', hasLenstax);
+                        });
+                    }
+
+                    // Re-evaluate the organization requirement when platform selections change.
+                    $(document).on('change', '.platform-select', function () {
+                        const card = $(this).closest('.assignment-card');
+                        const cardId = card.attr('id') || '';
+                        const cIndex = cardId.replace('card_', '');
+                        if (cIndex !== '') {
+                            updateOrganizationRequirement(cIndex);
+                        }
+                    });
 
                     function addAssignmentCard() {
                         let currentCardId = `card_${cardIndex}`;
@@ -333,6 +472,9 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                                         </div>
                                     </div>
                                 </div>
+
+                                <!-- Each selected employee gets an independent organization selector. -->
+                                <div class="row" id="organizationContainer_${cardIndex}"></div>
                             </div>
                         </div>
                     </div>
@@ -602,6 +744,37 @@ if (!isset($_SESSION['userDataLenstaxCrm']['user_id']) || $_SESSION['userDataLen
                             alert('Select at least one employee and work item for every assignment card.');
                             return false;
                         }
+
+                        // Client-side check: if Lenstax is selected, every selected employee
+                        // must have at least one organization selected.
+                        let organizationValidationFailed = false;
+                        cards.each(function () {
+                            const card = $(this);
+                            const hasLenstax = card.find('.platform-select').toArray().some(function (element) {
+                                return String($(element).val() || '').toLowerCase() === 'lenstax';
+                            });
+
+                            if (!hasLenstax) return;
+
+                            const selectedEmployees = card.find('.user-select-dropdown').val() || [];
+                            selectedEmployees.forEach(function (employeeId) {
+                                const organizationSelect = card.find(
+                                    `.organization-select[data-employee-id="${employeeId}"]`
+                                );
+
+                                if (!organizationSelect.length ||
+                                    organizationSelect.attr('data-loaded') !== '1' ||
+                                    !(organizationSelect.val() || []).length) {
+                                    organizationValidationFailed = true;
+                                }
+                            });
+                        });
+
+                        if (organizationValidationFailed) {
+                            alert('For Lenstax work, select at least one organization for every selected employee. If organizations are still loading, please wait and try again.');
+                            return false;
+                        }
+
                         document.getElementById("submitButton").style.display = "none";
                         document.getElementById("loadingButton").style.display = "inline-block";
                         form.submit();

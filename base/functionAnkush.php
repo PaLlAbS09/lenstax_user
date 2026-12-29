@@ -4,7 +4,7 @@
 		/* CONNECTION CLASS START */ 
 		function connectionDatabase()  
 		{
-			$connection = mysqli_connect("localhost","lenstaxuser_testcrm_user","DF%^&*&^%$dfg75QWE","lenstaxuser_testcrm_db");    
+			$connection = mysqli_connect("localhost","root","","lenstaxuser_testcrm");    
 			return $connection; 
 		}
 		/* CONNECTION CLASS END */ 
